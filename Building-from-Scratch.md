@@ -45,7 +45,7 @@ ng serve
     </div>
     ```
 
-##### Adding routes for Home Component
+#### Adding routes for Home Component
  - ***/src/app/app.module.ts***
     ```ts
     ...
@@ -70,3 +70,5 @@ ng serve
       ...
     })
     ```
+
+#### Create Main Page Content
